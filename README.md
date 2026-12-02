@@ -1,6 +1,8 @@
 # Standup Alibi Sprint
 
-[![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/gunawanp-ux/standup-alibi-20261202/rank.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/gunawanp-ux/standup-alibi-20261202/reward.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
 
 Reward pool: $2 — 1st $0.62 · 2nd $0.44 · 3rd $0.31 · 4th $0.21 · 5th $0.15 · 6th $0.11 · 7th $0.07 · 8th $0.05 · 9th $0.04
 
